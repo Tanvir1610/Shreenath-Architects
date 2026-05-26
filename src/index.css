@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-oak: #7D5A44;
+  --color-brand-oak-light: #A65D43;
+  --color-brand-terracotta: #A65D43;
+  --color-brand-terracotta-dark: #6B4D3A;
+  --color-brand-sand: #F9F7F2;
+  --color-brand-cream: #EAE7E2;
+  --color-brand-charcoal: #1A1A1A;
+  --color-brand-charcoal-light: #4A4A4A;
+  --color-brand-charcoal-muted: #7A7A7A;
+  
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --animate-fade-in: fade-in 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-slide-up: slide-up 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Custom styles for luxury touch */
+body {
+  background-color: var(--color-brand-sand);
+  color: var(--color-brand-charcoal);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Luxury scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-brand-sand);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-oak-light);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-oak);
+}
+
+.glow-led-vertical {
+  box-shadow: 0 0 15px rgba(253, 186, 116, 0.4), inset 0 0 8px rgba(253, 186, 116, 0.2);
+}
+
+.text-stroke-title {
+  -webkit-text-stroke: 1px rgba(28, 28, 28, 0.15);
+  color: transparent;
+}
